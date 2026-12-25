@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 OUT/
 dati/overture/*.state
+venv/
+build/
+comuni/
+*.log
+RIPRODUZIONE.md
